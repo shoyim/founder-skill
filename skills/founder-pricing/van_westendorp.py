@@ -168,5 +168,16 @@ def main(argv=None):
     return 0
 
 
+def _utf8_stdio():
+    """Windows consoles and pipes default to a legacy code page; this output is UTF-8."""
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            try:
+                stream.reconfigure(encoding="utf-8")
+            except ValueError:
+                pass
+
+
 if __name__ == "__main__":
+    _utf8_stdio()
     sys.exit(main())
