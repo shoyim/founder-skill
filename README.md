@@ -3,6 +3,10 @@
 Eleven Claude skills that test a business before you launch it. Free, MIT, no
 signup, no API key, nothing to connect.
 
+[O'zbekcha](README.uz.md) · [Worked example](examples/matcha-cafe/)
+
+[![test](https://github.com/shoyim/founder-skill/actions/workflows/test.yml/badge.svg)](https://github.com/shoyim/founder-skill/actions/workflows/test.yml)
+
 `skills/founder-board` `skills/founder-marketing` `skills/founder-cfo`
 `skills/founder-consumer` `skills/founder-launch` `skills/founder-pricing`
 `skills/founder-offer` `skills/founder-competitors` `skills/founder-brand`
@@ -22,7 +26,7 @@ you spend thousands of dollars finding out the hard way.
 Paste this repo link into Claude and say `install skill`:
 
 ```
-https://github.com/Jakeschincariol/founder-skill
+https://github.com/shoyim/founder-skill
 
 install skill
 ```
@@ -30,7 +34,7 @@ install skill
 Or as a plugin, in Claude Code:
 
 ```
-/plugin marketplace add Jakeschincariol/founder-skill
+/plugin marketplace add shoyim/founder-skill
 /plugin install founder-skill@founder-skill
 ```
 
@@ -39,7 +43,7 @@ Claude Code namespaces plugin skills, so installed as a plugin they show up as
 plain `/founder-board`:
 
 ```bash
-git clone https://github.com/Jakeschincariol/founder-skill.git
+git clone https://github.com/shoyim/founder-skill.git
 cp -r founder-skill/skills/founder-* ~/.claude/skills/
 ```
 
@@ -105,6 +109,9 @@ input is in the example files in this repo, so you can run the tools on it.)
    computed, not written: Profitable only if every unit earns money, year 1 makes
    a profit, break-even fits capacity and enough of the panel buys.
 
+The skills answer in the language you write in; file names, JSON keys and
+commands stay in English because the tools read them.
+
 You can also run any one on its own. `/founder-consumer --quick` on an idea you
 are only thinking about is a good way to find out if you should.
 
@@ -118,6 +125,8 @@ python3 skills/founder-consumer/panel.py init --customer founder/customer.json -
 python3 skills/founder-pricing/van_westendorp.py founder/panel/answers --price 6.50       # the acceptable price range
 python3 skills/founder-plan/compile.py --dir founder                                     # the plan and its verdict
 ```
+
+On Windows, use `python` or `py` instead of `python3`.
 
 **`unit_economics.py`** reads one JSON (example: `skills/founder-cfo/example.json`)
 and reports contribution, break-even, the margin at plan, year 1 by month, cash
@@ -178,13 +187,16 @@ skills/founder-ops/          SKILL.md
 skills/founder-launch/       SKILL.md
 skills/founder-plan/         SKILL.md, compile.py
 tests/                       the tests for every tool
+examples/matcha-cafe/        a worked example built with the tools
 ```
 
 Your own files live in `founder/` in your project. The skills read each other's.
 
 ## Credit
 
-Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai). Siblings:
+Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai). This repo is a fork of
+[Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill),
+maintained by [shoyim](https://github.com/shoyim). Siblings by the original author:
 [Arena](https://github.com/Jakeschincariol/arena-skill),
 [Replica](https://github.com/Jakeschincariol/replica-skill),
 [X](https://github.com/Jakeschincariol/x-agent-skill),
