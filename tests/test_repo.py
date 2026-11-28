@@ -72,7 +72,7 @@ class Repo(unittest.TestCase):
             "one is the consumer panel: it spins up 100 buyer agents trained on your target customer and runs your "
             "business through 100 buyer scenarios.",
             "Paste this repo link into Claude and say `install skill`",
-            "/plugin marketplace add Jakeschincariol/founder-skill",
+            "/plugin marketplace add shoyim/founder-skill",
             "/plugin install founder-skill@founder-skill",
             "## Fine print",
         ):
