@@ -59,6 +59,12 @@ The weekly numbers to track (from the CFO: units a day against break-even; from
 marketing: the channel numbers), the level that triggers a change, and a review on
 days 7, 14 and 30 with the questions to answer.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/launch.md` with the test, the countdown, the run sheet and the 30-day

@@ -68,6 +68,12 @@ moved, say so: the problem may be the market or the price, not the offer.
 - Follow the advertising and consumer-protection rules of the user's market for
   guarantees and claims (health claims especially). Not legal advice.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/offer.md` (problem list, the stack, costs, the value-equation scores, the

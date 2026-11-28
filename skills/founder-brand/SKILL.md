@@ -65,6 +65,12 @@ and nothing is registered until the user registers it.
 - No fonts, images or icons the user has no right to use.
 - Not legal advice on trademarks.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/brand.md`. Next: `/founder-ops` and `/founder-launch`.

@@ -70,6 +70,12 @@ Write `founder/competitors.md`:
    this skill can give.
 6. The threat: who could copy the new business fastest, and how.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/competitors.csv`, `founder/competitors.md`. Next: `/founder-consumer`

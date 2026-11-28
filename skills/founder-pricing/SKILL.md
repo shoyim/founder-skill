@@ -79,6 +79,12 @@ Write `founder/pricing.md`:
   long the CFO says the business can afford it.
 - No fake anchors: no "was $X" price that was never charged.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/pricing-curve.md`, `founder/pricing.md`. If the price changed, update

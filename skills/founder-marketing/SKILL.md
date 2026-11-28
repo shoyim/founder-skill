@@ -75,6 +75,12 @@ plus 16: what goes out each day, on which channel, with the message. Include:
 - Disclose paid partnerships. Follow the advertising rules for claims in the user's
   market (health and earnings claims especially). Not legal advice.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/marketing.md`. Next: `/founder-brand`, then `/founder-launch`.

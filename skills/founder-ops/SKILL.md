@@ -64,6 +64,12 @@ The ten things most likely to go wrong (a supplier runs out, a key person is sic
 the card terminal fails, a bad review, a slow month), each with how likely, how
 bad, and the plan.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/ops.md`, plus updated `founder/numbers.json` if real costs changed. Next:

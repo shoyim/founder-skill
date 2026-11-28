@@ -119,6 +119,12 @@ month, a reason code, the reason in their own voice, their main objection, what
 would change their mind, and four price answers (too cheap, a bargain, getting
 expensive, too expensive). Never edit a brief for one buyer.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/customer.json`, `founder/pitch.md`, `founder/panel/` (cards, briefs,

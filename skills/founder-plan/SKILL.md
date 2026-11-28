@@ -82,6 +82,12 @@ the plan, word for word.
 - If the user wants a PDF or a deck, offer to export the plan, but keep the
   markdown as the source of truth.
 
+## Language
+
+Talk to the user, and write the prose in `founder/`, in the language they write
+in. Keep file names, headings the tools look for, JSON keys, commands and codes
+(such as the panel's `reason_code`) in English: the tools read them.
+
 ## Output
 
 `founder/summary.md`, `founder/business-plan.md`, `founder/one-pager.md`. Then give
